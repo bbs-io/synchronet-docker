@@ -1,0 +1,12 @@
+{
+  "release": {
+    "name": "sbbs321e",
+    "hash": "d2a6dcb27169796c3931f81c22b90d656d32bd97",
+    "tag": "sbbs321e"
+  },
+  "nightly": {
+    "name": "20261203",
+    "hash": "82da693f765581ae4c3382cfe205316007e016ce",
+    "tag": "82da693f765581ae4c3382cfe205316007e016ce"
+  }
+}
